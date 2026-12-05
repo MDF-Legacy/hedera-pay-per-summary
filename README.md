@@ -58,7 +58,7 @@ payment rail, and the work is real and useful.
 
 Create **two ECDSA accounts** at https://portal.hedera.com (email signup):
 one for the service (receiver), one for the agent (payer). Each gets
-10,000 test HBAR from the faucet. No real money anywhere.
+1,000 test HBAR from the faucet. No real money anywhere.
 
 ```bash
 cp .env.example .env
@@ -118,8 +118,8 @@ The agent prints the summary, the cost, total spent vs budget, and the
   - Agent `0.0.11717062` → service `0.0.11717033`, 100,000 tinybars each.
     Total paid: 0.004 HBAR. Service returns a real 3-sentence extractive
     summary each time. The demo video shows run 4 live.
-- **HCS audit trail:** topic `0.0.11728424` — 6 messages (3 service
-  settlements + 3 agent decisions), one per paid request.
+- **HCS audit trail:** topic `0.0.11728424` — 8 messages (4 service
+  settlements + 4 agent decisions), one per paid request.
 - **Balances after the runs:** service `0.0.11717033` ~1,099.78 ℏ,
   agent `0.0.11717062` ~999.98 ℏ. Faucet note: the portal currently
   grants 1,000 ℏ per new account (not 10,000) and caps the faucet at
